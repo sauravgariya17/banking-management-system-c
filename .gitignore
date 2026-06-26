@@ -1,0 +1,24 @@
+*.exe
+*.o
+*.out
+*.obj
+*.log
+
+.vscode/
+.idea/
+
+*.txt~# Executable files
+*.exe
+*.out
+*.o
+*.obj
+
+# Log files
+*.log
+
+# IDE folders
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
