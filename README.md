@@ -2,7 +2,7 @@ Banking Management System
 
 Overview
 
-The Banking Management System is a console-based application developed in C that simulates real-world banking operations. It provides secure account management, transaction processing, and administrative controls. The project demonstrates the practical implementation of Data Structures and Algorithms (DSA), File Handling, and Password Hashing.
+A console-based Banking Management System developed in C using Binary Search Tree (BST), File Handling, Password Hashing, and Transaction Management.
 
 ---
 
